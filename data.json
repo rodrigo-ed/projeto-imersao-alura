@@ -1,0 +1,398 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "JavaScript é uma linguagem de programação leve, interpretada e orientada a objetos. É amplamente utilizada para criar páginas web interativas.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "HTML",
+    "descricao": "HTML (Linguagem de Marcação de HiperTexto) é o bloco de construção mais básico da web. Define o significado e a estrutura do conteúdo da web.",
+    "ano": 1993,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+  },
+  {
+    "nome": "CSS",
+    "descricao": "CSS (Cascading Style Sheets) é uma linguagem de folha de estilo usada para descrever a apresentação de um documento escrito em uma linguagem de marcação como HTML.",
+    "ano": 1996,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+  },
+  {
+    "nome": "Python",
+    "descricao": "Python é uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.",
+    "ano": 1991,
+    "link": "https://www.python.org/"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos e baseada em classes, projetada para ter o mínimo possível de dependências de implementação.",
+    "ano": 1995,
+    "link": "https://www.java.com/pt-BR/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# (pronuncia-se 'C sharp') é uma linguagem de programação moderna, orientada a objetos e de tipo seguro, desenvolvida pela Microsoft.",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script de propósito geral popular que é especialmente adequada para o desenvolvimento web.",
+    "ano": 1995,
+    "link": "https://www.php.net/"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superconjunto sintático estrito de JavaScript e adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Go é uma linguagem de programação de código aberto que facilita a criação de software simples, confiável e eficiente.",
+    "ano": 2009,
+    "link": "https://go.dev/"
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Rust é uma linguagem de programação que capacita todos a construir software confiável e eficiente.",
+    "ano": 2010,
+    "link": "https://www.rust-lang.org/pt-BR"
+  },
+  {
+    "nome": "Ruby",
+    "descricao": "Ruby é uma linguagem de programação dinâmica, de código aberto, focada na simplicidade e produtividade com uma sintaxe elegante que é natural de ler e fácil de escrever.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/"
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Swift é uma linguagem de programação poderosa e intuitiva para macOS, iOS, watchOS, tvOS e muito mais.",
+    "ano": 2014,
+    "link": "https://swift.org/"
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Kotlin é uma linguagem de programação moderna que torna o desenvolvimento mais divertido. É totalmente interoperável com Java e Android.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/"
+  },
+  {
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem de programação de propósito geral criada como uma extensão da linguagem C, com suporte a programação orientada a objetos.",
+    "ano": 1985,
+    "link": "https://isocpp.org/"
+  },
+  {
+    "nome": "C",
+    "descricao": "C é uma linguagem de programação de propósito geral que tem sido amplamente utilizada para desenvolvimento de sistemas e aplicações desde a sua criação.",
+    "ano": 1972,
+    "link": "https://en.cppreference.com/w/c"
+  },
+  {
+    "nome": "R",
+    "descricao": "R é uma linguagem de programação e ambiente de software livre para computação estatística e gráficos.",
+    "ano": 1993,
+    "link": "https://www.r-project.org/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada e concorrente, desenvolvida pelo Google, ideal para sistemas de backend e infraestrutura de alta performance.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "Google"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e estaticamente tipada que roda na JVM, amplamente utilizada para desenvolvimento Android e aplicações de backend.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "JVM",
+      "Android",
+      "multiplataforma"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional, melhorando a escalabilidade e manutenção de grandes projetos web.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que facilita a criação, implantação e execução de aplicações usando contêineres, isolando dependências e ambientes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "contêineres",
+      "DevOps",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Sistema de orquestração de contêineres open-source, usado para automatizar a implantação, escalonamento e gerenciamento de aplicações contentorizadas.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "DevOps",
+      "cloud computing",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework robusto de código aberto para a construção de interfaces de usuário e Single Page Applications (SPAs), mantido pelo Google.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "SPA",
+      "TypeScript"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo e acessível para a construção de interfaces de usuário, conhecido por sua facilidade de integração e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "interface de usuário",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança e performance, garantindo segurança de memória sem a necessidade de garbage collection.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) da HashiCorp que permite provisionar e gerenciar recursos de infraestrutura em nuvens públicas e privadas.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "DevOps",
+      "infraestrutura",
+      "cloud"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da AWS que permite executar código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "FaaS",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída e de alta performance, utilizada para construir pipelines de dados em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming de dados",
+      "mensageria",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados NoSQL, em memória, usado como cache, message broker e armazenamento de sessões devido à sua alta velocidade.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "NoSQL",
+      "performance"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs desenvolvida pelo Facebook que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "linguagem de consulta",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional (SQL) de código aberto, conhecido por sua robustez, conformidade com padrões e extensibilidade.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "SQL",
+      "relacional",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Estrutura de UI que move o trabalho reativo para a etapa de compilação, gerando código Vanilla JS eficiente e otimizado.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Kit de ferramentas de UI do Google para construir aplicações nativamente compiladas para mobile, web e desktop a partir de uma única base de código usando Dart.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "mobile",
+      "multiplataforma",
+      "UI",
+      "Dart"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação poderosa e intuitiva desenvolvida pela Apple para iOS, macOS, watchOS e tvOS, focada em segurança e velocidade.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "Apple",
+      "mobile",
+      "nativo"
+    ]
+  },
+  {
+    "nome": ".NET",
+    "descricao": "Framework de desenvolvimento moderno e open-source da Microsoft, utilizado para construir aplicações robustas para web, mobile e desktop.",
+    "data_criacao": "2002",
+    "link": "https://dotnet.microsoft.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "Microsoft",
+      "multiplataforma"
+    ]
+  },
+  {
+    "nome": "FastAPI",
+    "descricao": "Moderno framework web Python para construir APIs rápidas e assíncronas baseado em tipagem padrão Python, com foco em alta performance.",
+    "data_criacao": "2018",
+    "link": "https://fastapi.tiangolo.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "API",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Servidor de automação open-source que suporta a construção, implantação e automação de qualquer projeto, fundamental para CI/CD.",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "CI/CD",
+      "DevOps",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Sistema de monitoramento e alerta de código aberto altamente escalável, projetado para coleta de métricas em ambientes nativos da nuvem.",
+    "data_criacao": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "monitoramento",
+      "observabilidade",
+      "DevOps",
+      "time series"
+    ]
+  },
+  {
+    "nome": "WebAssembly (Wasm)",
+    "descricao": "Formato de instrução binária para uma máquina virtual baseada em pilha, projetado para executar código de alta performance em navegadores.",
+    "data_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "navegador",
+      "performance",
+      "compilação",
+      "low level"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework de desenvolvimento React que oferece renderização do lado do servidor (SSR), geração estática (SSG) e recursos de otimização de imagem e roteamento.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "SSR",
+      "React"
+    ]
+  },
+  {
+    "nome": "Istio",
+    "descricao": "Uma service mesh open-source que fornece uma maneira uniforme de proteger, conectar e monitorar microsserviços em ambientes de cluster Kubernetes.",
+    "data_criacao": "2017",
+    "link": "https://istio.io/",
+    "tags": [
+      "service mesh",
+      "microsserviços",
+      "cloud native",
+      "rede"
+    ]
+  },
+  {
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para implementação de lógica em smart contracts, usada primariamente na blockchain Ethereum.",
+    "data_criacao": "2014",
+    "link": "https://soliditylang.org/",
+    "tags": [
+      "linguagem de programação",
+      "blockchain",
+      "smart contracts",
+      "Ethereum"
+    ]
+  }
+]
